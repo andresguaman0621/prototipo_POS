@@ -1,0 +1,54 @@
+/* ============================================================================
+   DESIGN TOKENS · Marca personalizable
+   ----------------------------------------------------------------------------
+   >>> CLIENTE: reemplace estos valores por los colores corporativos de su marca.
+   Todo el sistema (botones, headers, gráficos) se deriva de estas variables,
+   así que cambiar la paleta aquí re-tematiza toda la aplicación.
+   ========================================================================== */
+:root {
+  /* Paleta de marca — verde/naranja gastronómico */
+  --brand-primary: #1f8a54; /* Verde principal */
+  --brand-primary-dark: #166b41;
+  --brand-primary-soft: #e6f4ec;
+  --brand-accent: #f2820d; /* Naranja acento (CTA, precios destacados) */
+  --brand-accent-dark: #d46f04;
+  --brand-accent-soft: #fdf0e0;
+
+  /* Neutros (tema claro) */
+  --bg: #f4f6f5;
+  --surface: #ffffff;
+  --surface-2: #f9faf9;
+  --border: #e4e8e6;
+  --text: #1c2622;
+  --text-muted: #667571;
+  --text-soft: #93a09b;
+
+  /* Semánticos */
+  --success: #1f8a54;
+  --danger: #d64545;
+  --danger-soft: #fbeaea;
+  --warning: #e0a106;
+  --info: #2f6fb0;
+
+  /* Método de pago (para gráficos/etiquetas) */
+  --pay-cash: #1f8a54;
+  --pay-transfer: #2f6fb0;
+
+  /* Tipografía */
+  --font-sans: 'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif;
+
+  /* Radios */
+  --radius-sm: 8px;
+  --radius: 12px;
+  --radius-lg: 18px;
+  --radius-pill: 999px;
+
+  /* Sombras */
+  --shadow-sm: 0 1px 2px rgba(28, 38, 34, 0.06);
+  --shadow: 0 4px 16px rgba(28, 38, 34, 0.08);
+  --shadow-lg: 0 12px 40px rgba(28, 38, 34, 0.16);
+
+  /* Layout */
+  --sidebar-w: 240px;
+  --header-h: 64px;
+}
